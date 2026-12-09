@@ -1,0 +1,26 @@
+{
+  "name": "CGT Bus Salamanca",
+  "short_name": "CGT Bus",
+  "description": "Seccion Sindical CGT — Salamanca de Transportes SA",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0a",
+  "theme_color": "#E30613",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/logo_gato_cgt_bus.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo_gato_cgt_bus.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

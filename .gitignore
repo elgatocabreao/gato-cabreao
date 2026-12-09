@@ -1,0 +1,27 @@
+node_modules
+dist
+dev-dist
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+.vscode
+.vite
+.vercel
+*.save
+.env*.save
+.aider*
+rags-data/processed/
+node_modules 2/
+chunks.json
+proyecto_completo.txt
+repomix-output.xml
+deno.lock
+supabase/.temp/
+
+# Convenio y datos internos locales
+*.bak
+scripts/convenio/informe.txt
+public/*.pdf
+public/mapas/
